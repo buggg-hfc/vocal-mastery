@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>声乐进阶完全指南 · Vocal Mastery（LV.0 零基础 → LV.6 业余天花板）</title>
+  <meta name="description" content="系统化交互式声乐学习平台：覆盖 LV.0 零基础到 LV.6 普通人业余天花板，支持男/女全声部切换，内置钢琴伴奏练声机、音域换声图谱、腹式呼吸节拍器、高音母音修饰与麦克风模拟、高清解剖图解与 37 节精选核验视频。" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Top Sticky Navigation -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="brand" href="#top" aria-label="声乐进阶完全指南首页">
+        <span class="brand__mark">声道</span>
+        <span class="brand__text">
+          <span class="brand__title">声乐进阶完全指南</span>
+          <span class="brand__sub">VOCAL MASTERY · LV.0 → LV.6</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a class="nav-link" href="#roadmap">升级路线</a>
+        <a class="nav-link" href="#fundamentals">练声与图解</a>
+        <a class="nav-link" href="#pop-track">流行专项</a>
+        <a class="nav-link" href="#classical-track">美声与音乐剧</a>
+        <a class="nav-link" href="#health-gear">护嗓与设备</a>
+        <a class="nav-link" href="#videos">视频与神器</a>
+        <a class="nav-link" href="#diagnoser">唱功自测</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="voice-toggle" id="global-voice-toggle" role="group" aria-label="全局声部参考切换">
+          <button type="button" class="voice-toggle__btn is-active" data-voice="male" aria-pressed="true">男声</button>
+          <button type="button" class="voice-toggle__btn" data-voice="female" aria-pressed="false">女声</button>
+        </div>
+        <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-label="切换导航菜单" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="移动端导航菜单">
+    <div class="mobile-drawer__links">
+      <a class="mobile-drawer__link" href="#roadmap">01 升级路线</a>
+      <a class="mobile-drawer__link" href="#fundamentals">02 练声与图解</a>
+      <a class="mobile-drawer__link" href="#pop-track">03 流行专项</a>
+      <a class="mobile-drawer__link" href="#classical-track">04 美声/音乐剧</a>
+      <a class="mobile-drawer__link" href="#health-gear">05 护嗓与设备</a>
+      <a class="mobile-drawer__link" href="#videos">06 视频与神器</a>
+      <a class="mobile-drawer__link" href="#diagnoser" style="grid-column:1/-1;">07 六维唱功自测与打卡</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__eyebrow">VOCAL SCIENCE · POP &amp; BEL CANTO · MALE &amp; FEMALE</div>
+          <h1 class="hero__title">从零基础破冰到<span>业余极限</span>的科学声乐指南</h1>
+          <p class="hero__lead">
+            面向所有水平与全声部（顶栏随时切换<strong>男声 / 女声</strong>音域参考）。用现代声乐解剖科学打破玄学描述：从腹式呼吸、胸声稳固、闭合头声到混声换声、强混 Belting 与美声音乐剧，内置四大可发声交互实验室与 37 节核验公开课。
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#fundamentals">启动钢琴伴奏练声机 →</a>
+            <a class="btn btn--ghost" href="#roadmap">查看 LV.0–LV.6 升级指南</a>
+          </div>
+          <div class="hero__metrics">
+            <div class="metric-item">
+              <span class="metric-value">LV.0 → LV.6</span>
+              <span class="metric-label">全周期 7 阶升级标准</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">4 大实验室</span>
+              <span class="metric-label">练声机/音域/呼吸/母音</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">37 课 + 6 神器</span>
+              <span class="metric-label">B站 &amp; YouTube 核验</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">男 / 女全声部</span>
+              <span class="metric-label">流行 + 美声双轨体系</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <figure class="hero__frame" style="margin:0;">
+            <img src="./assets/images/hero-vocal.jpg" alt="温暖自然光声学人声录音棚与大振膜电容麦克风" width="1280" height="720" />
+            <figcaption class="hero__caption">
+              <span>科学的发声方法 = <strong>放松不毁嗓 + 声区无缝统一 + 自由情感表达</strong></span>
+              <span class="tag tag--ochre">桌面 / 手机适配</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 01: LV.0 -> LV.6 Roadmap -->
+    <section class="section section--alt" id="roadmap">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">01 · PROGRESSION ROADMAP</p>
+          <h2 class="section-title">全周期 7 阶升级路线图（LV.0 零基础 → LV.6 普通人业余极限）</h2>
+          <p class="section-desc">
+            默认从零基础 <strong>LV.0</strong> 起步展示，点击任意阶段查看该级别现状画像、核心目标、伤嗓避坑、升级硬标准与配套课程；切换顶栏 <strong>男声 / 女声</strong> 可自动更新各阶段音域参考。
+          </p>
+        </header>
+
+        <div class="level-strip" id="level-strip" role="tablist" aria-label="声乐 7 阶水平导航"></div>
+        <div id="level-detail"></div>
+      </div>
+    </section>
+
+    <!-- Section 02: Universal Vocal Fundamentals & Interactive Labs -->
+    <section class="section" id="fundamentals">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">02 · VOCAL LABS &amp; ANATOMY FUNDAMENTALS</p>
+          <h2 class="section-title">声乐科学底座：交互发声实验室 &amp; 高清解剖图解</h2>
+          <p class="section-desc">
+            流行、摇滚、民谣、美声与音乐剧共用同一套人体发声引擎。使用下方 5 个专题页签直接跟琴开嗓、定位换声区、训练腹式呼吸并看懂声带与共鸣结构。
+          </p>
+        </header>
+
+        <div class="subtabs" id="fundamentals-subtabs" role="tablist" aria-label="声乐基础与实验室页签">
+          <button type="button" class="subtab-btn is-active" data-subtab="tab-warmup" aria-selected="true">🎹 ① 钢琴伴奏练声机</button>
+          <button type="button" class="subtab-btn" data-subtab="tab-range" aria-selected="false">📊 ② 音域图谱 &amp; 换声区</button>
+          <button type="button" class="subtab-btn" data-subtab="tab-breath" aria-selected="false">🫁 ③ 腹式呼吸节拍器</button>
+          <button type="button" class="subtab-btn" data-subtab="tab-diagrams" aria-selected="false">🔬 ④ 发声解剖三大图解</button>
+          <button type="button" class="subtab-btn" data-subtab="tab-techniques" aria-selected="false">🛠️ ⑤ 12 项核心技巧 &amp; 练声铁律</button>
+        </div>
+
+        <!-- Tab 1: Warmup Lab -->
+        <div class="subpanel is-active" id="tab-warmup">
+          <div id="warmup-lab-root"></div>
+        </div>
+
+        <!-- Tab 2: Range & Passaggio Map -->
+        <div class="subpanel" id="tab-range">
+          <div id="range-lab-root"></div>
+        </div>
+
+        <!-- Tab 3: Breath Pacer -->
+        <div class="subpanel" id="tab-breath">
+          <div id="breath-lab-root"></div>
+        </div>
+
+        <!-- Tab 4: 3 Custom Anatomical Diagrams with Lightbox -->
+        <div class="subpanel" id="tab-diagrams">
+          <div class="diagram-stack">
+            <!-- Diagram 1: Breathing Support -->
+            <article class="diagram-card">
+              <div class="diagram-card__media" data-zoom-src="./assets/images/breathing-support.jpg" data-zoom-caption="图解 01：腹式/肋腹联合呼吸支撑（✓ 沉肩扩肋 vs ✗ 耸肩胸式浅吸）">
+                <img src="./assets/images/breathing-support.jpg" alt="正确腹式肋腹呼吸与错误耸肩胸式呼吸对比解剖图" />
+                <button type="button" class="diagram-zoom-btn" data-zoom-src="./assets/images/breathing-support.jpg" data-zoom-caption="图解 01：腹式/肋腹联合呼吸支撑（✓ 沉肩扩肋 vs ✗ 耸肩胸式浅吸）">放大查看 ⤢</button>
+              </div>
+              <div class="diagram-card__body">
+                <span class="tag tag--sage">图解 01 · 呼吸动力引擎</span>
+                <h3>360° 肋腹联合呼吸支撑（Appoggio）：✓ 正确 vs ✗ 错误</h3>
+                <div class="diagram-points">
+                  <div class="diagram-point">
+                    <strong>✓ 左侧：沉肩 + 肋腹扩张</strong>
+                    吸气时双肩彻底放松不动，下肋骨与腰腹向前后左右 360° 柔和膨胀，横膈膜自然下沉蓄气。
+                  </div>
+                  <div class="diagram-point">
+                    <strong>✓ 歌唱时“保持扩张对抗”</strong>
+                    呼气发声时下肋骨不要瞬间塌掉！靠腰腹柔和撑住对抗，让气流细长、均匀、稳健输出。
+                  </div>
+                  <div class="diagram-point">
+                    <strong>✗ 右侧：耸肩浅吸（大忌）</strong>
+                    吸气猛抬双肩与锁骨会直接拉紧颈部斜角肌与喉外肌，不仅气短，还会瞬间锁死高音喉咙。
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Diagram 2: Resonance Cavities -->
+            <article class="diagram-card">
+              <div class="diagram-card__media" data-zoom-src="./assets/images/resonance-cavities.jpg" data-zoom-caption="图解 02：歌唱三大共鸣腔体剖面（① 头腔面罩 · ② 口腔软腭 · ③ 咽腔喉位与胸腔）">
+                <img src="./assets/images/resonance-cavities.jpg" alt="头腔面罩、口腔软腭与咽胸腔三大共鸣解剖剖面图" />
+                <button type="button" class="diagram-zoom-btn" data-zoom-src="./assets/images/resonance-cavities.jpg" data-zoom-caption="图解 02：歌唱三大共鸣腔体剖面（① 头腔面罩 · ② 口腔软腭 · ③ 咽腔喉位与胸腔）">放大查看 ⤢</button>
+              </div>
+              <div class="diagram-card__body">
+                <span class="tag tag--teal">图解 02 · 人体天然音箱</span>
+                <h3>三大共鸣腔体剖面：① 头腔面罩 · ② 口腔软腭 · ③ 咽胸腔</h3>
+                <div class="diagram-points">
+                  <div class="diagram-point">
+                    <strong>① 头腔 / 面罩区（高音通透）</strong>
+                    眉心、鼻窦与硬腭前上方的高频泛音集中区；通过 <code>Ng / Mm</code> 哼鸣把声音送到前方，高音轻盈穿透。
+                  </div>
+                  <div class="diagram-point">
+                    <strong>② 口腔与软腭（咬字与圆润）</strong>
+                    像闻花香或半打哈欠般柔和微抬软腭、保持舌尖轻抵下齿，是塑造明亮圆润音色与母音修饰的核心。
+                  </div>
+                  <div class="diagram-point">
+                    <strong>③ 稳定喉位与胸腔（厚度底座）</strong>
+                    喉结维持自然中立或微低位置（绝不剧烈上顶）；低中音声波与气管胸骨共振，带来温暖磁性厚度。
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Diagram 3: Vocal Folds Closure -->
+            <article class="diagram-card">
+              <div class="diagram-card__media" data-zoom-src="./assets/images/vocal-folds.jpg" data-zoom-caption="图解 03：喉镜俯视三种声带闭合状态（① 漏气虚声 · ② ✓ 健康平衡闭合 · ③ ✗ 过度挤压伤嗓）">
+                <img src="./assets/images/vocal-folds.jpg" alt="声带闭合俯视解剖对比图：漏气声、健康平衡闭合与挤压声" />
+                <button type="button" class="diagram-zoom-btn" data-zoom-src="./assets/images/vocal-folds.jpg" data-zoom-caption="图解 03：喉镜俯视三种声带闭合状态（① 漏气虚声 · ② ✓ 健康平衡闭合 · ③ ✗ 过度挤压伤嗓）">放大查看 ⤢</button>
+              </div>
+              <div class="diagram-card__body">
+                <span class="tag tag--terracotta">图解 03 · 声带闭合核心秘密</span>
+                <h3>声带俯视三种闭合状态：① 漏气 · ② ✓ 平衡闭合 · ③ ✗ 挤压伤嗓</h3>
+                <div class="diagram-points">
+                  <div class="diagram-point">
+                    <strong>① 闭合不足（漏气虚声 / Breathy）</strong>
+                    声带之间留有明显 V 形缝隙，大量空气直接泄漏；声音发虚、极快断气且容易吹干声带（仅作主歌情绪点缀）。
+                  </div>
+                  <div class="diagram-point">
+                    <strong>② ✓ 健康平衡闭合（黄金甜点）</strong>
+                    两片声带沿中线均匀轻柔接触并规律波动；省气、音色清亮立体、高音平滑进入混声且连唱不累。
+                  </div>
+                  <div class="diagram-point">
+                    <strong>③ ✗ 过度挤压（Pressed / 喊破）</strong>
+                    声带与假声带死命向内挤压充血、气压暴冲；听感死硬刺耳，长期如此极易导致声带水肿与声带小结！
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 5: 6 Laws & 12 Core Techniques -->
+        <div class="subpanel" id="tab-techniques">
+          <div style="margin-bottom:28px;">
+            <p class="section-eyebrow" style="margin-bottom:8px;">6 PRACTICE LAWS</p>
+            <h3 style="margin:0 0 14px 0;font-size:1.25rem;">高效练声 6 大黄金铁律（少走 90% 毁嗓弯路）</h3>
+            <div class="card-grid-3" id="practice-laws-grid"></div>
+          </div>
+          <div>
+            <p class="section-eyebrow" style="margin-bottom:8px;">12 CORE VOCAL TECHNIQUES</p>
+            <h3 style="margin:0 0 14px 0;font-size:1.25rem;">全周期 12 项核心发声技巧速查卡</h3>
+            <div class="card-grid-3" id="core-techniques-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Pop & Contemporary Vocal Track -->
+    <section class="section section--alt" id="pop-track">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">03 · POP, R&amp;B &amp; CONTEMPORARY TRACK</p>
+          <h2 class="section-title">流行与现代唱法专项（混声 · 强混 · 律动 · 麦克风控制）</h2>
+          <p class="section-desc">
+            面向华语/欧美流行、民谣、R&amp;B、摇滚与翻唱录棚：掌握“像说话一样自然”的混声通道、高音母音修饰、动态麦克风距与 6 阶分男女声实战选曲梯队。
+          </p>
+        </header>
+
+        <div class="card-grid-4" id="pop-pillars-grid" style="margin-bottom:26px;"></div>
+
+        <!-- Interactive Lab #4: Vowel Modification & Mic Technique -->
+        <div id="vowel-mic-lab-root" style="margin-bottom:28px;"></div>
+
+        <h3 style="margin:0 0 14px 0;font-size:1.22rem;">流行唱法 6 阶实战选曲与技术攻克天梯</h3>
+        <div class="table-wrap">
+          <table class="data-table data-table--responsive">
+            <thead>
+              <tr>
+                <th>水平阶段</th>
+                <th>主打风格</th>
+                <th>男声推荐曲目</th>
+                <th>女声推荐曲目</th>
+                <th>核心技术攻克要点</th>
+              </tr>
+            </thead>
+            <tbody id="pop-ladder-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Classical Bel Canto & Musical Theatre Track -->
+    <section class="section" id="classical-track">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">04 · BEL CANTO &amp; MUSICAL THEATRE TRACK</p>
+          <h2 class="section-title">美声、民族与音乐剧专项（腔体打开 · 歌手共振峰 · 戏剧张力）</h2>
+          <p class="section-desc">
+            即使主攻流行，系统借鉴美声的深沉呼吸框架、高位置泛音共鸣与换声关闭（Copertura）思维，也会让你的声音穿透力与抗疲劳续航力脱胎换骨。
+          </p>
+        </header>
+
+        <div class="card-grid-4" id="classical-pillars-grid" style="margin-bottom:26px;"></div>
+
+        <h3 style="margin:0 0 14px 0;font-size:1.22rem;">古典美声与音乐剧 6 阶练声曲 &amp; 曲目进阶表</h3>
+        <div class="table-wrap">
+          <table class="data-table data-table--responsive">
+            <thead>
+              <tr>
+                <th>水平阶段</th>
+                <th>经典练声教材</th>
+                <th>艺术歌曲 / 咏叹调 / 音乐剧代表曲目</th>
+                <th>声乐技术核心</th>
+              </tr>
+            </thead>
+            <tbody id="classical-ladder-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Vocal Health & Recording Gear Guide -->
+    <section class="section section--alt" id="health-gear">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">05 · VOCAL HEALTH &amp; STUDIO GEAR</p>
+          <h2 class="section-title">嗓音保护绝对红线（防声带小结）&amp; 居家练歌设备指南</h2>
+          <p class="section-desc">
+            钢琴琴弦断了能花钱换，声带只有一副！先守住科学护嗓的 4 条红线，再按不同预算理性配置居家录音与现场监听设备。
+          </p>
+        </header>
+
+        <h3 style="margin:0 0 14px 0;font-size:1.2rem;">四大毁嗓雷区与医学级养护急救法</h3>
+        <div class="card-grid-2" id="vocal-health-grid" style="margin-bottom:32px;"></div>
+
+        <h3 style="margin:0 0 14px 0;font-size:1.2rem;">居家录唱、K歌与驻唱设备分级避坑表</h3>
+        <div class="table-wrap">
+          <table class="data-table data-table--responsive">
+            <thead>
+              <tr>
+                <th>阶段与预算</th>
+                <th>推荐组合</th>
+                <th>核心选购参数</th>
+                <th>口碑参考型号</th>
+                <th>避坑建议</th>
+              </tr>
+            </thead>
+            <tbody id="gear-guide-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06: Verified Video Library & Free Tools -->
+    <section class="section" id="videos">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">06 · CURATED VIDEO LIBRARY &amp; TOOLS</p>
+          <h2 class="section-title">精选 37 节核验视频教程 &amp; 6 大免费声乐神器</h2>
+          <p class="section-desc">
+            整合 B 站高口碑中文声乐课与全球顶级 YouTube 声乐教练（Jacobs Vocal Academy、New York Vocal Coaching、Cheryl Porter、Chris Liepe 等），支持多维筛选、检索与本地学习打卡。
+          </p>
+        </header>
+
+        <div id="video-hub-root"></div>
+      </div>
+    </section>
+
+    <!-- Section 07: 6-Axis Vocal Diagnoser & Checklists -->
+    <section class="section section--alt" id="diagnoser">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">07 · SELF-ASSESSMENT &amp; DAILY ROUTINE</p>
+          <h2 class="section-title">六维唱功自测雷达 &amp; 每日开嗓/录音复盘清单</h2>
+          <p class="section-desc">
+            对照六个核心维度客观打分，实时生成你的能力雷达图、定位当前所处级别，并精准找出最值得优先突破的 2 项短板；下方打卡清单会自动保存在本地浏览器。
+          </p>
+        </header>
+
+        <div id="diagnoser-root"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <strong style="color:#faf7f2;font-family:var(--font-display);font-size:1.05rem;">声乐进阶完全指南 · Vocal Mastery Handbook</strong>
+        <div style="margin-top:4px;opacity:0.8;">从零基础破冰（LV.0）到普通人业余天花板（LV.6）的系统化交互声乐学习站</div>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="https://github.com/buggg-hfc/vocal-mastery" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+        <a href="https://github.com/buggg-hfc/vocal-mastery/tree/main/docs" target="_blank" rel="noopener noreferrer">5 篇 Markdown 深度手册 ↗</a>
+        <a href="#top">返回顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Diagram Zoom Lightbox -->
+  <div class="lightbox" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="图解放大查看">
+    <img class="lightbox__img" id="lightbox-img" src="" alt="" />
+    <div class="lightbox__bar">
+      <span id="lightbox-caption"></span>
+      <button type="button" class="lightbox__close" id="lightbox-close">关闭 ✕</button>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
